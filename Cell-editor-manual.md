@@ -51,6 +51,8 @@
     - 우측 맨 끝에 있는 새로고침 버튼을 누르면 현재 작업중인 레이어들을 다시 불러옵니다.
  ![cell_reflash](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/cell_reflash_8.png)
 
+
+<br>
 ### 2. Multi cell value edit 
  1. 기능 활성화
      - Multi cell edit 버튼을 체크하면 multi cell edit 화면이 나타납니다.
