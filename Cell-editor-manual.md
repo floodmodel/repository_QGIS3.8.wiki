@@ -34,8 +34,8 @@
 
 ### 1. Cell value edit
 > 1. 기능 활성화<br>
- - Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
- - QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
+>  - Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
+>  - QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
  
 
 2. 대상 레이어 선택하기
