@@ -1,18 +1,18 @@
 # QGIS plugin for Cell editor Tool User’s Manual
 ## 1. 설치
-> 본 플러그인을 사용하기 전에 아래의 사항을 미리 설치해야 합니다. 
+ 본 플러그인을 사용하기 전에 아래의 사항을 미리 설치해야 합니다. 
 
-> ※ QGIS 사용시 주의사항
-> ○	파일경로 및 파일명은 모두 영문 또는 숫자로 함.
-> ○	OS 운영체제는 Windows 10 을 기준으로 함.
-> ○	OS의 Username이 한글인 경우 QGIS 관련 동작에서 일부 오류가 발견됨
+ ※ QGIS 사용시 주의사항
+ ○	파일경로 및 파일명은 모두 영문 또는 숫자로 함.
+ ○	OS 운영체제는 Windows 10 을 기준으로 함.
+ ○	OS의 Username이 한글인 경우 QGIS 관련 동작에서 일부 오류가 발견됨
 
-> 1.1 	QGIS 설치 
-> ●	아래 경로로 QGIS 3.8 버전을 다운로드 받은 후 기본 경로에 설치합니다 .
-> ○	https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe
+ 1.1 	QGIS 설치 
+ ●	아래 경로로 QGIS 3.8 버전을 다운로드 받은 후 기본 경로에 설치합니다 .
+ ○	https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe
 
-> 1.2 	QGIS Plugin 설치
-> ●	QGIS 프로그램 상단의 목록에서 [플러그인 - 플러그인 관리 및 설치]를 선택합니다. 
+ 1.2 	QGIS Plugin 설치
+ ●	QGIS 프로그램 상단의 목록에서 [플러그인 - 플러그인 관리 및 설치]를 선택합니다. 
 
  
 
