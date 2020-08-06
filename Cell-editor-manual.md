@@ -30,10 +30,10 @@
 ## 2.기능 실행
 
 ### 1. Cell value edit
-> 1. 기능 활성화<br>
->    - Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
->    - QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
-> ![cell_menu](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/cell_menu_5.png)
+ 1. 기능 활성화<br>
+    - Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
+    - QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
+ ![cell_menu](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/cell_menu_5.png)
 
 > 2. 대상 레이어 선택하기
 >    - QGIS에 Base Layer, Filled DEM, Flow direction 총 세개의 파일(*.tif)을 추가합니다.
