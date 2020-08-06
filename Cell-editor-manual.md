@@ -20,7 +20,7 @@
  <image 2>
 
  * 저장소 이름을 작성 후 아래 URL을 붙여 넣고 확인 버튼을 클릭합니다.<br>
- &nbsp;&nbsp;&nbsp;* [repository_url](https://raw.githubusercontent.com/floodmodel/repository_QGIS3.8/master/plugins.xml)
+ &nbsp;&nbsp;&nbsp;* https://raw.githubusercontent.com/floodmodel/repository_QGIS3.8/master/plugins.xml
 
  <image 3>
 
@@ -34,6 +34,7 @@
 
 ### 1. Cell value edit
 1. 기능 활성화
+&nbsp;&nbsp;&nbsp;
 * Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
 * QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
  
