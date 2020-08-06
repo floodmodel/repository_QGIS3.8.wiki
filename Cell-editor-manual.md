@@ -9,8 +9,7 @@
 
 ### 1.1 QGIS 설치 
  * 아래 경로로 QGIS 3.8 버전을 다운로드 받은 후 기본 경로에 설치합니다.<br>
- &nbsp;&nbsp;&nbsp;* https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe
-
+ &nbsp;&nbsp;&nbsp;* [qgis_download](https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe)
 ### 1.2 QGIS Plugin 설치
  * QGIS 프로그램 상단의 목록에서 [플러그인 - 플러그인 관리 및 설치]를 선택합니다. 
 
@@ -21,7 +20,7 @@
  <image 2>
 
  * 저장소 이름을 작성 후 아래 URL을 붙여 넣고 확인 버튼을 클릭합니다.<br>
- &nbsp;&nbsp;&nbsp;* https://raw.githubusercontent.com/floodmodel/repository_QGIS3.8/master/plugins.xml
+ &nbsp;&nbsp;&nbsp;* [repository_url](https://raw.githubusercontent.com/floodmodel/repository_QGIS3.8/master/plugins.xml)
 
  <image 3>
 
@@ -29,14 +28,15 @@
  
  <image 4>
 
+<br>
 ## 2.기능 실행
 ### 1. Cell value edit
-1)	기능 활성화
-●	Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
-●	QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
+1. 기능 활성화
+* Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
+* QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
  
 
-2)	대상 레이어 선택하기
+2. 대상 레이어 선택하기
 ●	QGIS에 Base Layer, Filled DEM, Flow direction 총 세개의 파일(*.tif)을 추가합니다.
 ●	각 콤보 박스에 알맞은 레이어를 선택하면 ‘CellValue’라는 이름의 벡터 파일이 생성됩니다.
  
