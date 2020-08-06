@@ -9,7 +9,7 @@
 
 ### 1.1 QGIS 설치 
  * 아래 경로로 QGIS 3.8 버전을 다운로드 받은 후 기본 경로에 설치합니다.<br>
- &nbsp;&nbsp;&nbsp;* [qgis_download](https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe)
+ &nbsp;&nbsp;&nbsp;* https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe
 ### 1.2 QGIS Plugin 설치
  * QGIS 프로그램 상단의 목록에서 [플러그인 - 플러그인 관리 및 설치]를 선택합니다. 
 
