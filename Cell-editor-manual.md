@@ -5,7 +5,7 @@
  ※ QGIS 사용시 주의사항<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;일명은 모두 영문 또는 숫자로 함.<br>
-  OS 운영체제는 Windows 10 을 기준으로 함.<br>
+  * OS 운영체제는 Windows 10 을 기준으로 함.<br>
      ● OS의 Username이 한글인 경우 QGIS 관련 동작에서 일부 오류가 발견됨<br>
 
  1.1 	QGIS 설치 
