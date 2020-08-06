@@ -12,7 +12,7 @@
  &nbsp;&nbsp;&nbsp; * https://download.osgeo.org/qgis/win64/QGIS-OSGeo4W-3.8.3-1-Setup-x86_64.exe
 ### 2. QGIS Plugin 설치
  - QGIS 프로그램 상단의 목록에서 [플러그인 - 플러그인 관리 및 설치]를 선택합니다. 
-
+![install_plugin_menu](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/install_plugin_menu_1.png)
  <image 1>
 
  - [설정] 탭으로 들어가서 [실험적인 플러그인도 표시]에 체크표시 후 플러그인 저장소 하단에 위치한 추가 버튼을 클릭합니다.
