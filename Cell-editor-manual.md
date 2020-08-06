@@ -1,23 +1,5 @@
 # QGIS plugin for Cell editor Tool User’s Manual
-
-> (주)헤르메시스
-> Copyright
-> Copyright © 2020 HermeSys Co., Ltd. All rights reserved.
- 
-> Restricted Rights Legend
-> 이 프로그램과 문서는 ㈜헤르메시스 라이선스 동의 하에서 편집될 수 있습니다. 사용,복사,인쇄,인용은 동의없이 자유롭게 가능합니다.
- 
-> Document Info
-> Document Name : QGIS plug-in for Cell editor model User’s Manual
-> Document Date : 2020-08-06
- 
-> Info(공급자 정보)
-> 헤르메시스
-> (11416) 경기도 양주시 광적면 부흥로 847, 양주 테크노 시티 513호
-> TEL:031-837-7102
-> Homepage:http://www.hermesys.co.kr
-
-# 1. 설치
+## 1. 설치
 > 본 플러그인을 사용하기 전에 아래의 사항을 미리 설치해야 합니다. 
 
 > ※ QGIS 사용시 주의사항
