@@ -53,6 +53,7 @@
 
 
 <br>
+
 ### 2. Multi cell value edit 
  1. 기능 활성화
      - Multi cell edit 버튼을 체크하면 multi cell edit 화면이 나타납니다.
