@@ -53,25 +53,25 @@
 
 ### 2. Multi cell value edit 
  1. 기능 활성화
-   - Multi cell edit 버튼을 체크하면 multi cell edit 화면이 나타납니다.
-   - Cell edit value와 동일하게 QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
+     - Multi cell edit 버튼을 체크하면 multi cell edit 화면이 나타납니다.
+     - Cell edit value와 동일하게 QGIS에 레이어를 추가해야 기능이 활성화 됩니다.
  ![multi_menu](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_menu_9.png)
 
  2. 변경 할 레이어 선택하기
-   - QGIS에 대상이 되는 파일(*.asc, *.tif)을 추가합니다.
-   - 콤보 박스에서 레이어를 선택하면 SAGA 프로그램이 실행되면서 벡터 레이어가 생성됩니다.
+     - QGIS에 대상이 되는 파일(*.asc, *.tif)을 추가합니다.
+     - 콤보 박스에서 레이어를 선택하면 SAGA 프로그램이 실행되면서 벡터 레이어가 생성됩니다.
  ![multi_select_layer](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_select_layer_10.png)
  
  3. 값 변경하기
-   - 선택 전체 일괄로 값으로 변경
-     -	콤보박스 옆 격자 이미지 버튼(좌)을 클릭 후 마우스를 드래그 하여 벡터 레이어에서 값을 변경할 범위를 지정합니다.
-     -	버튼 옆 활성화 된 입력 칸에 일괄로 지정할 값을 입력 후 엔터 키를 누릅니다.
+     - 선택 전체 일괄로 값으로 변경
+       - 콤보박스 옆 격자 이미지 버튼(좌)을 클릭 후 마우스를 드래그 하여 벡터 레이어에서 값을 변경할 범위를 지정합니다.
+       - 버튼 옆 활성화 된 입력 칸에 일괄로 지정할 값을 입력 후 엔터 키를 누릅니다.
   ![multi_change_value_all](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_change_value_all_11.png)
 
-   - 선택 전체 증감 값 적용
-     -	콤보박스 옆 사칙연산 이미지 버튼(우)을 클릭 후 벡터 레이어에서 값을 변경할 범위를 지정합니다.
-     -	버튼 옆 활성화 된 입력 칸에 사칙연산 기호와 증감시킬 값을 입력 후 엔터키를 누릅니다.
-       - 이때 고도를 증가시킬 경우 반드시 + 기호를 함께 사용해야 합니다. ex) +1
+     - 선택 전체 증감 값 적용
+       - 콤보박스 옆 사칙연산 이미지 버튼(우)을 클릭 후 벡터 레이어에서 값을 변경할 범위를 지정합니다.
+       - 버튼 옆 활성화 된 입력 칸에 사칙연산 기호와 증감시킬 값을 입력 후 엔터키를 누릅니다.
+         - 이때 고도를 증가시킬 경우 반드시 + 기호를 함께 사용해야 합니다. ex) +1
  ![multi_change_value_inde](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_change_value_inde_12.png)
 
  4. 변경 값 저장하기
