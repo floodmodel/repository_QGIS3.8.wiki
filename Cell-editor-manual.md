@@ -29,7 +29,9 @@
  <image 4>
 
 <br>
+
 ## 2.기능 실행
+
 ### 1. Cell value edit
 1. 기능 활성화
 * Cell value edit 버튼을 체크하면 cell value edit 화면이 나타납니다.
