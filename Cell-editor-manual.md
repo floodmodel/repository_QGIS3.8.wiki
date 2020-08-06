@@ -75,15 +75,15 @@
  ![multi_change_value_inde](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_change_value_inde_12.png)
 
  4. 변경 값 저장하기
-   - 기존 파일에 덮어쓰기
-     -	왼쪽에 위치한 디스크 이미지 버튼을 클릭하면 기존 파일에 덮어씌워 파일을 저장합니다.
-     - 만약 레이어를 불러온 후 한 번도 저장한 경우가 없다면 새로 저장 할 이름과 위치를 입력 하도록 되어 있습니다.
+     - 기존 파일에 덮어쓰기
+       - 왼쪽에 위치한 디스크 이미지 버튼을 클릭하면 기존 파일에 덮어씌워 파일을 저장합니다.
+       - 만약 레이어를 불러온 후 한 번도 저장한 경우가 없다면 새로 저장 할 이름과 위치를 입력 하도록 되어 있습니다.
  ![multi_save](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_save_13.png)
 
-   - 다른 이름으로 저장하기
-     - 오른쪽에 위치한 연필모양이 추가된 디스크 이미지 버튼을 클릭하여 저장 할 이름과 위치를 입력합니다.
+     - 다른 이름으로 저장하기
+       - 오른쪽에 위치한 연필모양이 추가된 디스크 이미지 버튼을 클릭하여 저장 할 이름과 위치를 입력합니다.
   ![multi_save_as](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_save_as_14.png)
  
  5. 레이어 새로고침
-   - 우측 맨 끝에 있는 새로고침 버튼을 누르면 현재 선택된 레이어를 다시 불러옵니다.
+     - 우측 맨 끝에 있는 새로고침 버튼을 누르면 현재 선택된 레이어를 다시 불러옵니다.
  ![multi_reflash](https://github.com/floodmodel/repository_QGIS3.8/blob/master/Cell%20editor/wiki%20image/multi_reflash_15.png)
